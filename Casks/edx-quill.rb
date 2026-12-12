@@ -2,14 +2,14 @@
 cask "edx-quill" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "1.0.9"
-  sha256 arm:   "7f44cea16f838790e2785e4fca64e7e3d85fc279cb727a2b2705b4bf3d493f02",
-         intel: "1f69cc75cb16684404220b22626b3d48613d0d86f6ffaeb861a2c4d1b466e0fc"
+  version "1.0.10"
+  sha256 arm:   "7d35be176631f60d44fa3886d703ccd6a356ed028947483135da6885f3fa67d7",
+         intel: "2644f5bde5c3b3c9aaccc286641c4d69e8f17ff57cebbffbf77d620968f96663"
 
   url "https://github.com/Edx-X11/EDX-Quill/releases/download/v#{version}/EDX-Quill-#{version}-mac-#{arch}.dmg"
   name "EDX Quill"
   desc "Document editor for Word files old and new, text and JSON"
-  homepage "https://edx-x11.github.io/EDX-Quill/"
+  homepage "https://quill.etworks.xyz/"
 
   livecheck do
     url :url
