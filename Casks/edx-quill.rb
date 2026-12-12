@@ -2,9 +2,9 @@
 cask "edx-quill" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "1.0.7"
-  sha256 arm:   "8868555368d6c7e860b3a34ae3b9eabddf81ff2aedf11e47c685e6ccd94f83d6",
-         intel: "21fc8f814275967720f69eadbbcd8f9bc22630e3d371e33a4c129f896c035701"
+  version "1.0.8"
+  sha256 arm:   "a8f284279b92654938e522a2f1fe8216d194a4100645bede71d32bb8c9e95f4d",
+         intel: "15e66487d6ed0a5e3212a03a3f7a59091d791a0f8f8a4b1f959b925d5ba6b961"
 
   url "https://github.com/Edx-X11/EDX-Quill/releases/download/v#{version}/EDX-Quill-#{version}-mac-#{arch}.dmg"
   name "EDX Quill"
